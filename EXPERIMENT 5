@@ -72,11 +72,11 @@
         "print(\"Number of features:\", iris.data.shape[1])\n"
       ],
       "metadata": {
-        "id": "V4R51ihU7p-y",
-        "outputId": "af2b4fa1-9bcd-401a-cf59-b7b199e30e42",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "V4R51ihU7p-y",
+        "outputId": "af2b4fa1-9bcd-401a-cf59-b7b199e30e42"
       },
       "execution_count": 8,
       "outputs": [
@@ -102,11 +102,11 @@
         "print(iris.feature_names)\n"
       ],
       "metadata": {
-        "id": "oxif6mCr7wVj",
-        "outputId": "2d5a9c1e-b312-4916-af4f-ff0d2116f2c2",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "oxif6mCr7wVj",
+        "outputId": "2d5a9c1e-b312-4916-af4f-ff0d2116f2c2"
       },
       "execution_count": 9,
       "outputs": [
@@ -131,11 +131,11 @@
         "print(iris.target_names)\n"
       ],
       "metadata": {
-        "id": "0kH6R5b572K_",
-        "outputId": "81703124-7369-4dea-a541-fca882cf3a84",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "0kH6R5b572K_",
+        "outputId": "81703124-7369-4dea-a541-fca882cf3a84"
       },
       "execution_count": 10,
       "outputs": [
@@ -182,11 +182,11 @@
         "print(\"Total Columns:\", df.shape[1])\n"
       ],
       "metadata": {
-        "id": "YEo6SFyh8HYq",
-        "outputId": "ab4b174d-89c9-47f2-92f0-af0c64df1dc3",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "YEo6SFyh8HYq",
+        "outputId": "ab4b174d-89c9-47f2-92f0-af0c64df1dc3"
       },
       "execution_count": 12,
       "outputs": [
@@ -211,11 +211,11 @@
         "print(df.columns)"
       ],
       "metadata": {
-        "id": "b7ZNYkDU8NEo",
-        "outputId": "7d342088-8dcc-4142-c157-6e100b946dce",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "b7ZNYkDU8NEo",
+        "outputId": "7d342088-8dcc-4142-c157-6e100b946dce"
       },
       "execution_count": 13,
       "outputs": [
@@ -239,11 +239,11 @@
         "df.info()"
       ],
       "metadata": {
-        "id": "43g381838T_p",
-        "outputId": "6c586406-926d-4e82-ba9c-d40a4ae22d82",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "43g381838T_p",
+        "outputId": "6c586406-926d-4e82-ba9c-d40a4ae22d82"
       },
       "execution_count": 14,
       "outputs": [
@@ -275,11 +275,11 @@
         "print(df['species'].value_counts())"
       ],
       "metadata": {
-        "id": "8IhWZ_EL8aDY",
-        "outputId": "c0234c28-3846-4530-9ac2-c237845a8d7f",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "8IhWZ_EL8aDY",
+        "outputId": "c0234c28-3846-4530-9ac2-c237845a8d7f"
       },
       "execution_count": 15,
       "outputs": [
@@ -313,12 +313,12 @@
         "display(X.head())\n"
       ],
       "metadata": {
-        "id": "Wjl_8N0v8-lO",
-        "outputId": "2132b2a5-9730-4d3b-d0e0-ae4f224dd4b1",
         "colab": {
           "base_uri": "https://localhost:8080/",
           "height": 223
-        }
+        },
+        "id": "Wjl_8N0v8-lO",
+        "outputId": "2132b2a5-9730-4d3b-d0e0-ae4f224dd4b1"
       },
       "execution_count": 16,
       "outputs": [
@@ -513,11 +513,11 @@
         "print(y)\n"
       ],
       "metadata": {
-        "id": "eN7orUxx9F9E",
-        "outputId": "69e854d6-be89-45db-fff2-4f904fbd6a65",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "eN7orUxx9F9E",
+        "outputId": "69e854d6-be89-45db-fff2-4f904fbd6a65"
       },
       "execution_count": 17,
       "outputs": [
@@ -546,11 +546,11 @@
         "print(\"Shape of y:\", y.shape)\n"
       ],
       "metadata": {
-        "id": "tUvIRRNH9LhR",
-        "outputId": "ccd8afa0-568e-4da1-889d-e22c9330b478",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "tUvIRRNH9LhR",
+        "outputId": "ccd8afa0-568e-4da1-889d-e22c9330b478"
       },
       "execution_count": 18,
       "outputs": [
@@ -599,11 +599,11 @@
         "print(\"y_test shape:\", y_test.shape)\n"
       ],
       "metadata": {
-        "id": "O9ejzIah9da2",
-        "outputId": "7abcfdb7-8fde-4c00-fc2c-5ac71476d9be",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "O9ejzIah9da2",
+        "outputId": "7abcfdb7-8fde-4c00-fc2c-5ac71476d9be"
       },
       "execution_count": 20,
       "outputs": [
@@ -634,11 +634,11 @@
         "print(pd.Series(y_test).value_counts().sort_index())\n"
       ],
       "metadata": {
-        "id": "PWGTcVAO9i_L",
-        "outputId": "d5058eba-e6a2-423a-ba99-6abc0ed0d8bf",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "PWGTcVAO9i_L",
+        "outputId": "d5058eba-e6a2-423a-ba99-6abc0ed0d8bf"
       },
       "execution_count": 21,
       "outputs": [
@@ -705,11 +705,11 @@
         "print(\"K-NN Model Training Completed Successfully!\")\n"
       ],
       "metadata": {
-        "id": "hTBAwAZe99ZO",
-        "outputId": "40046933-8ca2-4d5b-b09d-7d49a2515f48",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "hTBAwAZe99ZO",
+        "outputId": "40046933-8ca2-4d5b-b09d-7d49a2515f48"
       },
       "execution_count": 24,
       "outputs": [
@@ -730,11 +730,11 @@
         "print(knn_model)"
       ],
       "metadata": {
-        "id": "IQL8iXJ3-C_n",
-        "outputId": "9ac9ff69-ec6b-492c-fec9-7fd3f9013f15",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "IQL8iXJ3-C_n",
+        "outputId": "9ac9ff69-ec6b-492c-fec9-7fd3f9013f15"
       },
       "execution_count": 25,
       "outputs": [
