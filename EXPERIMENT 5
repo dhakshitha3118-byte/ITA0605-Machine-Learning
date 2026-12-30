@@ -64,11 +64,11 @@
         "print(\"Predicted Class:\", prediction)"
       ],
       "metadata": {
-        "id": "JqHF9UsZIiVn",
-        "outputId": "f5520a6d-76cb-43a9-ed72-b4a96a0ccd95",
         "colab": {
           "base_uri": "https://localhost:8080/"
-        }
+        },
+        "id": "JqHF9UsZIiVn",
+        "outputId": "f5520a6d-76cb-43a9-ed72-b4a96a0ccd95"
       },
       "execution_count": 27,
       "outputs": [
